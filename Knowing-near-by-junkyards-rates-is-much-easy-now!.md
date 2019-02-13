@@ -1,0 +1,14 @@
+
+Virginia Street, Chicago, IL 23rd June 2014 - In the recent press conference held at the prominent five star hotel in the city, the president of the junkyards firm said that it was his deep pleasure to announce that their firm can now help thousands of Americans who are living in the US to find a best junkyard closer to them to get rid of the old automobile that has remained useless for so many years.He also added that many homeowners would have some old car or truck lying near their homes for many years now, which might be rusting and causing great harm to the environment. These automobiles would also occupy a large number of spaces in front of their homes or in the garage which can hinder the look of the homes or cause depletion in the aesthetic look of their homes. Sometimes, few car owners tend to have a sentimental feeling that they tend to keep their used cars for a long time and would now wish to dispose it somewhere safe. When a person needs to sell an automobile in a junkyard, he can look for the [nearby junk yard rates](http://www.nearbyjunkyards.com/) to find a good one which would offer him the best price for his car.
+
+He also added that people these days have much concern regarding safeguarding their environment and hence they prefer to sell the unused cars, trucks and other automobiles to these junkyards as they are much safer and have separate places to dump the unused vehicles. There are few other junk yards that specialize in taking away the vehicles that belongs to a particular brand for retaining its spare parts and hence they pay a handsome amount for older vehicles. Apart from the cash people receive for their old vehicles, some would even get a junkyard tax deduction if they are able to prove that their vehicle is theirs with appropriate documents.
+
+The president also said that people can find a list of all junk yards in the USA at their website and refine the search by narrowing the options to their locality as it would help them to contact the firms much easily. This is also advantageous as the removal of the vehicle is also quick and hassle free. The people need not be worried about choosing the wrong junkyard as their website ranks all junk yards in the USA based on various parameters like quick service, good money, ease of removal etc. He also added that he hoped that this service of theirs would help many to find a correct junk yard based on their preferences and to get good money for the same.
+
+About the company: This firm is the ultimate destination to know about near by junkyards rates in America. It has an advanced search that allows users to find those junk yards that specialize in dealing with cars or trucks for their convenience. With a well established network with many leading US junkyards, this firm is able to meet the demands of many people who are looking to sell their old vehicle.
+
+**Contact information:**
+
+Virginia Street,
+
+Chicago, IL 60653
